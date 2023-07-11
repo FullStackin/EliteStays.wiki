@@ -36,11 +36,11 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## StrikeBnb
+# StrikeBnb
 
-### Listing Management
+## Listing Management
 
-Create Property Listing: 
+Create Property Listing 
 
 **User Story:** As a host, I want to be able to create and manage property listings on the Airbnb platform.
 
@@ -48,3 +48,4 @@ Create Property Listing:
   * I can fill out a detailed form with information about my property, including title, description, location, amenities, pricing, and availability.
     * So that I can provide potential guests with accurate and attractive property listings.
 
+Viewing Property Listings
