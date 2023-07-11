@@ -1,0 +1,6 @@
+![Screenshot 2023-07-10 at 10 23 14 AM](https://github.com/FullStackin/StrikeBnb/assets/98979833/a163a720-faa5-4b66-9ced-2b3c0717d4b1)
+![Screenshot 2023-07-11 at 2 01 03 AM](https://github.com/FullStackin/StrikeBnb/assets/98979833/493e67b5-9e6a-4614-983a-3c2dd5fae296)
+![Screenshot 2023-07-11 at 2 01 20 AM](https://github.com/FullStackin/StrikeBnb/assets/98979833/30e3b65f-197b-4325-8205-f26b8dccd53f)
+![Screenshot 2023-07-11 at 2 01 46 AM](https://github.com/FullStackin/StrikeBnb/assets/98979833/f5322b5b-e47d-4b27-8e9f-c2cc98f7a262)
+![Screenshot 2023-07-11 at 2 03 25 AM](https://github.com/FullStackin/StrikeBnb/assets/98979833/86000d40-89df-4706-9f2c-f2d5eb4c037d)
+![Screenshot 2023-07-11 at 2 03 59 AM](https://github.com/FullStackin/StrikeBnb/assets/98979833/9bbfcbd0-fa01-446e-a427-c16d3faca594)
