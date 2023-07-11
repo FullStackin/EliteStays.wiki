@@ -128,7 +128,12 @@
 
 * When I'm on the `/bookings/:id/review` page or accessing my profile's review history:
   * I can make changes to my existing review, providing updated feedback or adding additional comments.
-    * So thatCertainly! Here's an aesthetically pleasing representation of the user stories for the 4 Full CRUD MVP features using Markdown:
+
+### Delete Reviews
+* User Story - As a user, I want to be able to delete my reviews on the StrikeBnb platform.
+* When I visit the "/bookings/:id/review" page or access my profile's review history:
+   * I should be able to delete my existing review.
+   * The purpose is to remove my review from the platform if I no longer want it to be visible or relevant.
 
 ## Messaging
 ### Sending Messages
