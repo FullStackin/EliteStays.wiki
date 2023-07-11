@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-![Screenshot 2023-07-11 at 2 30 56 AM](https://github.com/FullStackin/StrikeBnb/assets/98979833/961b6219-1b48-4b1e-bc14-726b4ac95fa9)
+![PNG image](https://github.com/FullStackin/StrikeBnb/assets/98979833/7111e8fe-1d14-48b9-82f1-a14f55c9564b)
 
 
 ## Backend Routes
